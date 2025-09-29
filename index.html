@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página en GitHub Pages</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        p {
+            line-height: 1.6;
+            color: #666;
+        }
+        .highlight {
+            background-color: #e7f3ff;
+            padding: 10px;
+            border-left: 4px solid #2196F3;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡Bienvenido a mi página web!</h1>
+        <p>Esta es mi primera página web creada con GitHub Pages.</p>
+        
+        <div class="highlight">
+            <p><strong>¡Funciona!</strong> Esta página está siendo servida automáticamente por GitHub Pages.</p>
+        </div>
+        
+        <h2>Sobre este proyecto</h2>
+        <p>Esta página web fue creada como parte de una tarea para aprender a usar GitHub Pages. GitHub Pages permite hospedar sitios web estáticos directamente desde un repositorio de GitHub.</p>
+        
+        <h2>Características de GitHub Pages</h2>
+        <ul>
+            <li>Hosting gratuito para sitios web estáticos</li>
+            <li>Actualización automática cuando subes cambios al repositorio</li>
+            <li>Soporte para dominios personalizados</li>
+            <li>Integración perfecta con GitHub</li>
+        </ul>
+        
+        <p><em>Página creada el: <span id="fecha"></span></em></p>
+    </div>
+
+    <script>
+        document.getElementById('fecha').textContent = new Date().toLocaleDateString('es-ES');
+    </script>
+</body>
+</html>
